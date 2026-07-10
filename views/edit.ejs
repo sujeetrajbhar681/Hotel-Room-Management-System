@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <center>
+      <h2>Edit Room!!</h2>
+      <form action="/update/<%= data._id %>?_method=PATCH" method="post">
+        Room No:
+        <input type="text" name="roomNo" id=""  value="<%= data.roomNo %>"/><br />
+        Room Type:
+        <input type="text" name="roomType" id=""  value="<%= data.roomType %>"/><br />
+        Price Per Night:
+        <input type="text" name="PPNight" id=""  value="<%= data.PPNight %>"/><br />
+        Capacity:
+        <input type="text" name="Capacity" id=""  value="<%= data.Capacity %>"/><br />
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </center>
+  </body>
+</html>
